@@ -1,0 +1,19 @@
+{
+  "supplied_manuscript": "IEEE_ACCESS_Agent.pdf",
+  "sha256": "f05e017eabd3e5792606c0f504ab4f4ca79492e0813496c123a6ec58795dbde5",
+  "checked_date": "2026-11-12",
+  "matches": {
+    "proof_obligations": 24,
+    "finite_states": 2127,
+    "finite_operation_attempts": 49776,
+    "reference_replays": 9600,
+    "mutant_replays": 86400,
+    "qualified_trials_per_method": 550,
+    "model_detected_budget16": 550,
+    "random_detected_budget16": 546,
+    "model_combined_detected_budget16": 550,
+    "random_combined_detected_budget16": 550,
+    "elapsed_time_trials": 1100
+  },
+  "manuscript_pdf_included": false
+}
