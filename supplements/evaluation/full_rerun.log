@@ -1,0 +1,108 @@
+
+[unit checks]
+test_probe_sleep_set_preserves_all_classes (checks.ValidationChecks.test_probe_sleep_set_preserves_all_classes) ... ok
+test_rejects_unsupported_syntax (checks.ValidationChecks.test_rejects_unsupported_syntax) ... ok
+test_simultaneous_assignment (checks.ValidationChecks.test_simultaneous_assignment) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.011s
+
+OK
+
+[proof/source and schedule bridge]
+{'equivalent_core': True, 'same_context': True, 'identical_suites': 600, 'identical_schedules': 9600, 'schedule_digest': 'da08945ab9bfe65ec98252a02b93e399d49126dd6aebe9c0de656d599700b9e8', 'transformations': [{'event': 'INITIALISATION', 'removed_derived_labels': [], 'substituted_parameters': []}, {'event': 'Reserve', 'removed_derived_labels': [], 'substituted_parameters': []}, {'event': 'Execute', 'removed_derived_labels': [], 'substituted_parameters': []}, {'event': 'Transfer', 'removed_derived_labels': [], 'substituted_parameters': []}, {'event': 'Acknowledge', 'removed_derived_labels': [], 'substituted_parameters': []}, {'event': 'Release', 'removed_derived_labels': ['remaining_card', 'remaining_definition', 'remaining_disjoint', 'remaining_partition'], 'substituted_parameters': ['remaining']}, {'event': 'Expire', 'removed_derived_labels': ['remaining_card', 'remaining_definition', 'remaining_disjoint', 'remaining_partition'], 'substituted_parameters': ['remaining']}]}
+
+[complete finite conformance]
+{'requests': 1, 'capacity': 1, 'states': 13, 'enabled_transitions': 26, 'rejected_attempts': 78, 'all_attempts': 104, 'complete': True, 'seconds': 0.06145850499990502}
+{'requests': 2, 'capacity': 1, 'states': 133, 'enabled_transitions': 412, 'rejected_attempts': 1716, 'all_attempts': 2128, 'complete': True, 'seconds': 1.0890631899999335}
+{'requests': 3, 'capacity': 2, 'states': 1981, 'enabled_transitions': 10806, 'rejected_attempts': 36738, 'all_attempts': 47544, 'complete': True, 'seconds': 21.623035012999935}
+
+[paired scheduling experiment]
+2 1 nominal completed
+2 1 random completed
+2 1 model_conflicts completed
+2 1 canonical_independence completed
+4 2 nominal completed
+4 2 random completed
+4 2 model_conflicts completed
+4 2 canonical_independence completed
+8 3 nominal completed
+8 3 random completed
+8 3 model_conflicts completed
+8 3 canonical_independence completed
+{
+  "configurations": [
+    [
+      2,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      8,
+      3
+    ]
+  ],
+  "seed_count": 50,
+  "budget": 16,
+  "methods": [
+    "nominal",
+    "random",
+    "model_conflicts",
+    "canonical_independence"
+  ],
+  "clean_replays": 9600,
+  "mutant_replays": 86400,
+  "elapsed_seconds": 89.518240246,
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "model_sha256": "3106908be47025152a08e1ea65438f884af7ae0b9d718b6b0c84e0bab0105941"
+}
+
+[statistical analysis]
+# Recorded study results
+
+Four evaluation mutants pass the nominal schedule. One of them has an
+unreachable mutation branch at capacity one and is excluded for that configuration.
+Two other evaluation mutants fail nominal execution and are reported separately.
+
+| Requests/capacity | Method | Budget 4 | Budget 16 |
+|---|---|---:|---:|
+| 2/1 | nominal | 0/150 | 0/150 |
+| 2/1 | random | 94/150 | 146/150 |
+| 2/1 | model_conflicts | 103/150 | 150/150 |
+| 2/1 | canonical_independence | 25/150 | 25/150 |
+| 4/2 | nominal | 0/200 | 0/200 |
+| 4/2 | random | 189/200 | 200/200 |
+| 4/2 | model_conflicts | 186/200 | 200/200 |
+| 4/2 | canonical_independence | 88/200 | 88/200 |
+| 8/3 | nominal | 0/200 | 0/200 |
+| 8/3 | random | 197/200 | 200/200 |
+| 8/3 | model_conflicts | 196/200 | 200/200 |
+| 8/3 | canonical_independence | 156/200 | 156/200 |
+
+## Paired model-minus-random detection differences
+
+| Budget | Difference (percentage points) | 95% seed-cluster bootstrap interval |
+|---:|---:|---:|
+| 1 | 4.91 | [0.55, 9.27] |
+| 2 | 2.55 | [-1.64, 6.73] |
+| 4 | 0.91 | [-1.82, 3.64] |
+| 8 | 0.00 | [-2.18, 2.18] |
+| 16 | 0.73 | [0.18, 1.45] |
+
+[standalone timing]
+{'requests': 2, 'capacity': 1, 'method': 'nominal', 'median_generation_ms': 0.032329000021036336, 'median_clean_suite_replay_ms': 16.00106749998531, 'median_end_to_end_suite_ms': 16.031188499994187}
+{'requests': 2, 'capacity': 1, 'method': 'random', 'median_generation_ms': 0.9488279999914084, 'median_clean_suite_replay_ms': 14.859987500017269, 'median_end_to_end_suite_ms': 15.79262550006888}
+{'requests': 2, 'capacity': 1, 'method': 'model_conflicts', 'median_generation_ms': 3.4072315000344133, 'median_clean_suite_replay_ms': 15.574621499979457, 'median_end_to_end_suite_ms': 19.011131999945974}
+{'requests': 2, 'capacity': 1, 'method': 'canonical_independence', 'median_generation_ms': 0.20359100000177932, 'median_clean_suite_replay_ms': 15.296194999962154, 'median_end_to_end_suite_ms': 15.48738299999286}
+{'requests': 4, 'capacity': 2, 'method': 'nominal', 'median_generation_ms': 0.05143700008147789, 'median_clean_suite_replay_ms': 29.554254999993645, 'median_end_to_end_suite_ms': 29.599657999995088}
+{'requests': 4, 'capacity': 2, 'method': 'random', 'median_generation_ms': 3.191875500021979, 'median_clean_suite_replay_ms': 27.478008000002774, 'median_end_to_end_suite_ms': 30.78628500003333}
+{'requests': 4, 'capacity': 2, 'method': 'model_conflicts', 'median_generation_ms': 9.712784499981808, 'median_clean_suite_replay_ms': 28.118179999978565, 'median_end_to_end_suite_ms': 37.88080799995441}
+{'requests': 4, 'capacity': 2, 'method': 'canonical_independence', 'median_generation_ms': 0.43996549999292256, 'median_clean_suite_replay_ms': 27.910680499985574, 'median_end_to_end_suite_ms': 28.34162850001576}
+{'requests': 8, 'capacity': 3, 'method': 'nominal', 'median_generation_ms': 0.0920685000096455, 'median_clean_suite_replay_ms': 59.85382499994785, 'median_end_to_end_suite_ms': 59.948291999887715}
+{'requests': 8, 'capacity': 3, 'method': 'random', 'median_generation_ms': 12.178319499923873, 'median_clean_suite_replay_ms': 54.9026255000058, 'median_end_to_end_suite_ms': 67.19928250009843}
+{'requests': 8, 'capacity': 3, 'method': 'model_conflicts', 'median_generation_ms': 37.30002949998834, 'median_clean_suite_replay_ms': 56.26852699998608, 'median_end_to_end_suite_ms': 95.11031700003514}
+{'requests': 8, 'capacity': 3, 'method': 'canonical_independence', 'median_generation_ms': 1.420506499982821, 'median_clean_suite_replay_ms': 56.50829250004108, 'median_end_to_end_suite_ms': 57.93251050010895}

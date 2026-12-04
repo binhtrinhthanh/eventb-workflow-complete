@@ -1,0 +1,13 @@
+requests,capacity,method,candidates,overlap_pattern,first_application_accepted,guard_invalidated,median_guard_invalidated_per_suite
+2,1,nominal,46,0,0,0,0.0
+2,1,random,46,46,46,26,18.0
+2,1,model_conflicts,46,46,46,25,18.5
+2,1,canonical_independence,46,46,44,23,2.0
+4,2,nominal,140,0,0,0,0.0
+4,2,random,140,140,140,66,49.0
+4,2,model_conflicts,140,140,140,67,41.5
+4,2,canonical_independence,140,140,136,62,5.0
+8,3,nominal,472,0,0,0,0.0
+8,3,random,472,472,472,200,134.0
+8,3,model_conflicts,472,472,472,200,119.5
+8,3,canonical_independence,472,472,461,180,15.0

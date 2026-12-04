@@ -1,0 +1,21 @@
+% Replace the prose under Request-priority baseline in Section V-E.
+% Retain the existing request-priority results table.
+\paragraph{Request-priority baseline.}
+\hl{We evaluated a request-priority baseline inspired by the
+priority-change mechanism of PCT}~\cite{burckhardt2010pct}.
+\hl{Each schedule starts from a seeded permutation of request
+priorities and uses one demotion at a uniformly sampled hook
+step. At every step, the scheduler selects an enabled hook of
+the highest-priority eligible request and breaks ties uniformly.
+The same adapter precedence constraints, three configurations,
+50 seeds, paired checking modes, and replay budgets apply.
+Table}~\ref{tab:wf_priority_baseline} \hl{reports the detection
+counts.}
+
+\hl{This experiment compares priority-based selection among
+enabled hooks. PCT's original probability bound is stated for
+thread scheduling. The correspondence between that scheduling
+model and these atomic hook executions, including the depth of
+each seeded fault under the original PCT definition, has not
+been established. The reported counts therefore provide an
+empirical comparison at the declared hook boundaries.}

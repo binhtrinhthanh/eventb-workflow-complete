@@ -1,0 +1,265 @@
+{
+  "clean_runs": 2,
+  "rodin": "3.9.0.202406100806-9b87fe13d",
+  "java": "21.0.13.1",
+  "atelier_b_feature": "2.4.1.r16756",
+  "atelier_b_core": "1.7.1.r16756",
+  "atelier_b_linux": "2.4.0.r16756",
+  "tactic_profile": "Workflow Atelier",
+  "rodin_archive_sha256": "e8809ee898017ad1ad4fe354fe5d7867427e2d568dc051fa2fa4338c3f417e79",
+  "proofs": {
+    "Resource": {
+      "generated": 24,
+      "automatic": 24,
+      "kinds": {
+        "WD": 3,
+        "INV": 15,
+        "THM": 6
+      },
+      "obligations": [
+        {
+          "name": "conservation/WD",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "INITIALISATION/free_nonnegative/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "INITIALISATION/conservation/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "INITIALISATION/closed_not_held/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "INITIALISATION/ack_after_effect/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Reserve/free_nonnegative/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Reserve/conservation/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Reserve/closed_not_held/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Execute/ack_after_effect/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Acknowledge/ack_after_effect/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Release/remaining_partition/THM",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Release/remaining_disjoint/THM",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Release/remaining_card/WD",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Release/remaining_card/THM",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Release/free_nonnegative/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Release/conservation/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Release/closed_not_held/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Expire/remaining_partition/THM",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Expire/remaining_disjoint/THM",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Expire/remaining_card/WD",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Expire/remaining_card/THM",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Expire/free_nonnegative/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Expire/conservation/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "Expire/closed_not_held/INV",
+          "status": 1000,
+          "manual": false
+        }
+      ]
+    },
+    "ResourceHooks": {
+      "generated": 22,
+      "automatic": 22,
+      "kinds": {
+        "FIN": 1,
+        "INV": 10,
+        "WD": 8,
+        "VAR": 3
+      },
+      "obligations": [
+        {
+          "name": "FIN",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "INITIALISATION/phase_disjoint/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "INITIALISATION/cache_domain/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ValidateExecuteOK/request_binding/WD",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ValidateExecuteOK/epoch_binding/WD",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ValidateExecuteOK/phase_disjoint/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ValidateExecuteOK/cache_domain/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ValidateExecuteOK/VAR",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ValidateExecuteFail/request_binding/WD",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ValidateExecuteFail/epoch_binding/WD",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ValidateExecuteFail/phase_disjoint/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ValidateExecuteFail/cache_domain/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ValidateExecuteFail/VAR",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ApplyExecuteOK/request_binding/WD",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ApplyExecuteOK/epoch_binding/WD",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ApplyExecuteOK/phase_disjoint/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ApplyExecuteOK/cache_domain/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ApplyExecuteReject/request_binding/WD",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ApplyExecuteReject/epoch_binding/WD",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ApplyExecuteReject/phase_disjoint/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ApplyExecuteReject/cache_domain/INV",
+          "status": 1000,
+          "manual": false
+        },
+        {
+          "name": "ApplyExecuteReject/VAR",
+          "status": 1000,
+          "manual": false
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+Workspace: /tmp/rodin-headless.bTfycx
+Processing 1 archives
+
+=== Step 1: Extracting archives ===
+  SharedWorkflowHooks → SharedWorkflowHooks
+
+=== Step 2: Building headless builder plugin ===
+----------
+1. WARNING in /tmp/rodin-headless.cLTvHl/rodinbuilder/HeadlessBuilder.java (at line 17)
+	import org.eventb.core.ast.Formula;
+	       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The import org.eventb.core.ast.Formula is never used
+----------
+2. WARNING in /tmp/rodin-headless.cLTvHl/rodinbuilder/HeadlessBuilder.java (at line 18)
+	import org.eventb.core.ast.FormulaFactory;
+	       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The import org.eventb.core.ast.FormulaFactory is never used
+----------
+3. WARNING in /tmp/rodin-headless.cLTvHl/rodinbuilder/HeadlessBuilder.java (at line 19)
+	import org.eventb.core.ast.Predicate;
+	       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The import org.eventb.core.ast.Predicate is never used
+----------
+3 problems (3 warnings)
+  Plugin built: /tmp/rodin-headless.cLTvHl/rodinbuilder_rodinheadlesscLTvHl.jar
+
+=== Step 3: Running Rodin headless builder ===
+Rodin build timeout: 95s
+Importing: SharedWorkflowHooks
+Auto-tactic profile: Workflow Atelier
+Building workspace...
+Build complete.
+=== Static check results ===
+  Resource: OK
+  ResourceHooks: OK
+  HookCalls: OK
+  Pool: OK
+Static check: ALL COMPONENTS ACCURATE
+=== Auto-prove: Resource ===
+  Total POs: 24, undischarged: 0
+  Discharged: 24/24
+=== Auto-prove: ResourceHooks ===
+  Total POs: 25, undischarged: 3
+
+ERROR: Rodin headless builder timed out after 95s; skipping archive repackaging.

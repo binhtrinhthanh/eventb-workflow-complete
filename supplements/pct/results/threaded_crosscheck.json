@@ -1,0 +1,2830 @@
+{
+  "control": [
+    {
+      "ranking": [
+        [
+          0,
+          "reserve"
+        ],
+        [
+          1,
+          "reserve"
+        ]
+      ],
+      "change_point": 1,
+      "first_hook_failures": [
+        4,
+        4
+      ]
+    },
+    {
+      "ranking": [
+        [
+          0,
+          "reserve"
+        ],
+        [
+          1,
+          "reserve"
+        ]
+      ],
+      "change_point": 2,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "ranking": [
+        [
+          0,
+          "reserve"
+        ],
+        [
+          1,
+          "reserve"
+        ]
+      ],
+      "change_point": 3,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "ranking": [
+        [
+          0,
+          "reserve"
+        ],
+        [
+          1,
+          "reserve"
+        ]
+      ],
+      "change_point": 4,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "ranking": [
+        [
+          1,
+          "reserve"
+        ],
+        [
+          0,
+          "reserve"
+        ]
+      ],
+      "change_point": 1,
+      "first_hook_failures": [
+        4,
+        4
+      ]
+    },
+    {
+      "ranking": [
+        [
+          1,
+          "reserve"
+        ],
+        [
+          0,
+          "reserve"
+        ]
+      ],
+      "change_point": 2,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "ranking": [
+        [
+          1,
+          "reserve"
+        ],
+        [
+          0,
+          "reserve"
+        ]
+      ],
+      "change_point": 3,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "ranking": [
+        [
+          1,
+          "reserve"
+        ],
+        [
+          0,
+          "reserve"
+        ]
+      ],
+      "change_point": 4,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    }
+  ],
+  "workflow": [
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 1,
+      "n_workers": 16,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 1,
+      "n_workers": 16,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 1,
+      "n_workers": 16,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 1,
+      "n_workers": 16,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 2,
+      "n_workers": 16,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 2,
+      "n_workers": 16,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 2,
+      "n_workers": 16,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 2,
+      "n_workers": 16,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        18,
+        18
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 3,
+      "n_workers": 16,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 3,
+      "n_workers": 16,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 3,
+      "n_workers": 16,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 3,
+      "n_workers": 16,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 4,
+      "n_workers": 16,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 4,
+      "n_workers": 16,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 4,
+      "n_workers": 16,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 4,
+      "n_workers": 16,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 5,
+      "n_workers": 16,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 5,
+      "n_workers": 16,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 5,
+      "n_workers": 16,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 5,
+      "n_workers": 16,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        24,
+        24
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 6,
+      "n_workers": 16,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 6,
+      "n_workers": 16,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 6,
+      "n_workers": 16,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 6,
+      "n_workers": 16,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 7,
+      "n_workers": 16,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 7,
+      "n_workers": 16,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 7,
+      "n_workers": 16,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 7,
+      "n_workers": 16,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        6,
+        6
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 8,
+      "n_workers": 16,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 8,
+      "n_workers": 16,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 8,
+      "n_workers": 16,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 8,
+      "n_workers": 16,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 9,
+      "n_workers": 16,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 9,
+      "n_workers": 16,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 9,
+      "n_workers": 16,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 9,
+      "n_workers": 16,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 10,
+      "n_workers": 16,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 10,
+      "n_workers": 16,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 10,
+      "n_workers": 16,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 10,
+      "n_workers": 16,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 11,
+      "n_workers": 16,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 11,
+      "n_workers": 16,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 11,
+      "n_workers": 16,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 11,
+      "n_workers": 16,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 12,
+      "n_workers": 16,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 12,
+      "n_workers": 16,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 12,
+      "n_workers": 16,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 12,
+      "n_workers": 16,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 13,
+      "n_workers": 16,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 13,
+      "n_workers": 16,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 13,
+      "n_workers": 16,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 13,
+      "n_workers": 16,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 14,
+      "n_workers": 16,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 14,
+      "n_workers": 16,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 14,
+      "n_workers": 16,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 14,
+      "n_workers": 16,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 15,
+      "n_workers": 16,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 15,
+      "n_workers": 16,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 15,
+      "n_workers": 16,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 15,
+      "n_workers": 16,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 16,
+      "n_workers": 16,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 16,
+      "n_workers": 16,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 16,
+      "n_workers": 16,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "seed": 0,
+      "replay": 16,
+      "n_workers": 16,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        15,
+        15
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 1,
+      "n_workers": 32,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 1,
+      "n_workers": 32,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 1,
+      "n_workers": 32,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 1,
+      "n_workers": 32,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 1,
+      "n_workers": 32,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        50,
+        50
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 2,
+      "n_workers": 32,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 2,
+      "n_workers": 32,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 2,
+      "n_workers": 32,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        14,
+        14
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 2,
+      "n_workers": 32,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 2,
+      "n_workers": 32,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 3,
+      "n_workers": 32,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 3,
+      "n_workers": 32,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 3,
+      "n_workers": 32,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 3,
+      "n_workers": 32,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 3,
+      "n_workers": 32,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 4,
+      "n_workers": 32,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 4,
+      "n_workers": 32,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 4,
+      "n_workers": 32,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        45,
+        45
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 4,
+      "n_workers": 32,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 4,
+      "n_workers": 32,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        22,
+        22
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 5,
+      "n_workers": 32,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 5,
+      "n_workers": 32,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 5,
+      "n_workers": 32,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 5,
+      "n_workers": 32,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 5,
+      "n_workers": 32,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 6,
+      "n_workers": 32,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 6,
+      "n_workers": 32,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 6,
+      "n_workers": 32,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 6,
+      "n_workers": 32,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 6,
+      "n_workers": 32,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 7,
+      "n_workers": 32,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 7,
+      "n_workers": 32,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 7,
+      "n_workers": 32,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        34,
+        34
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 7,
+      "n_workers": 32,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 7,
+      "n_workers": 32,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 8,
+      "n_workers": 32,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 8,
+      "n_workers": 32,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 8,
+      "n_workers": 32,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 8,
+      "n_workers": 32,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 8,
+      "n_workers": 32,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 9,
+      "n_workers": 32,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 9,
+      "n_workers": 32,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 9,
+      "n_workers": 32,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        6,
+        6
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 9,
+      "n_workers": 32,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 9,
+      "n_workers": 32,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 10,
+      "n_workers": 32,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 10,
+      "n_workers": 32,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 10,
+      "n_workers": 32,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        17,
+        17
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 10,
+      "n_workers": 32,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 10,
+      "n_workers": 32,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 11,
+      "n_workers": 32,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 11,
+      "n_workers": 32,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 11,
+      "n_workers": 32,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 11,
+      "n_workers": 32,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 11,
+      "n_workers": 32,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 12,
+      "n_workers": 32,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 12,
+      "n_workers": 32,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 12,
+      "n_workers": 32,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        38,
+        38
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 12,
+      "n_workers": 32,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 12,
+      "n_workers": 32,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        36,
+        36
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 13,
+      "n_workers": 32,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 13,
+      "n_workers": 32,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 13,
+      "n_workers": 32,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        14,
+        14
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 13,
+      "n_workers": 32,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 13,
+      "n_workers": 32,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        10,
+        10
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 14,
+      "n_workers": 32,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 14,
+      "n_workers": 32,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 14,
+      "n_workers": 32,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 14,
+      "n_workers": 32,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 14,
+      "n_workers": 32,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 15,
+      "n_workers": 32,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 15,
+      "n_workers": 32,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 15,
+      "n_workers": 32,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 15,
+      "n_workers": 32,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 15,
+      "n_workers": 32,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 16,
+      "n_workers": 32,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 16,
+      "n_workers": 32,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 16,
+      "n_workers": 32,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        20,
+        20
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 16,
+      "n_workers": 32,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 4,
+      "capacity": 2,
+      "seed": 0,
+      "replay": 16,
+      "n_workers": 32,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 1,
+      "n_workers": 64,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 1,
+      "n_workers": 64,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 1,
+      "n_workers": 64,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        48,
+        48
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 1,
+      "n_workers": 64,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 1,
+      "n_workers": 64,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 2,
+      "n_workers": 64,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 2,
+      "n_workers": 64,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 2,
+      "n_workers": 64,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        41,
+        41
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 2,
+      "n_workers": 64,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 2,
+      "n_workers": 64,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        21,
+        21
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 3,
+      "n_workers": 64,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 3,
+      "n_workers": 64,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 3,
+      "n_workers": 64,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        18,
+        18
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 3,
+      "n_workers": 64,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 3,
+      "n_workers": 64,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        10,
+        10
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 4,
+      "n_workers": 64,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 4,
+      "n_workers": 64,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 4,
+      "n_workers": 64,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        10,
+        10
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 4,
+      "n_workers": 64,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 4,
+      "n_workers": 64,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        42,
+        42
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 5,
+      "n_workers": 64,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 5,
+      "n_workers": 64,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 5,
+      "n_workers": 64,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        42,
+        42
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 5,
+      "n_workers": 64,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 5,
+      "n_workers": 64,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        12,
+        12
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 6,
+      "n_workers": 64,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 6,
+      "n_workers": 64,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 6,
+      "n_workers": 64,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        56,
+        56
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 6,
+      "n_workers": 64,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 6,
+      "n_workers": 64,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 7,
+      "n_workers": 64,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 7,
+      "n_workers": 64,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 7,
+      "n_workers": 64,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        56,
+        56
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 7,
+      "n_workers": 64,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 7,
+      "n_workers": 64,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 8,
+      "n_workers": 64,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 8,
+      "n_workers": 64,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 8,
+      "n_workers": 64,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        16,
+        16
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 8,
+      "n_workers": 64,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 8,
+      "n_workers": 64,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        36,
+        36
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 9,
+      "n_workers": 64,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 9,
+      "n_workers": 64,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        116,
+        116
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 9,
+      "n_workers": 64,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        55,
+        55
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 9,
+      "n_workers": 64,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 9,
+      "n_workers": 64,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 10,
+      "n_workers": 64,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 10,
+      "n_workers": 64,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 10,
+      "n_workers": 64,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        72,
+        72
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 10,
+      "n_workers": 64,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 10,
+      "n_workers": 64,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        34,
+        34
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 11,
+      "n_workers": 64,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 11,
+      "n_workers": 64,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 11,
+      "n_workers": 64,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        12,
+        12
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 11,
+      "n_workers": 64,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 11,
+      "n_workers": 64,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 12,
+      "n_workers": 64,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 12,
+      "n_workers": 64,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 12,
+      "n_workers": 64,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        8,
+        8
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 12,
+      "n_workers": 64,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 12,
+      "n_workers": 64,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        62,
+        62
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 13,
+      "n_workers": 64,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 13,
+      "n_workers": 64,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 13,
+      "n_workers": 64,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        8,
+        8
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 13,
+      "n_workers": 64,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 13,
+      "n_workers": 64,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        66,
+        66
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 14,
+      "n_workers": 64,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 14,
+      "n_workers": 64,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 14,
+      "n_workers": 64,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        30,
+        30
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 14,
+      "n_workers": 64,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 14,
+      "n_workers": 64,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        90,
+        90
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 15,
+      "n_workers": 64,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 15,
+      "n_workers": 64,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 15,
+      "n_workers": 64,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 15,
+      "n_workers": 64,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 15,
+      "n_workers": 64,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        72,
+        72
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 16,
+      "n_workers": 64,
+      "mutant": null,
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 16,
+      "n_workers": 64,
+      "mutant": "reserve_lost_update",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 16,
+      "n_workers": 64,
+      "mutant": "release_wrong_key",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 16,
+      "n_workers": 64,
+      "mutant": "execute_after_release",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    },
+    {
+      "requests": 8,
+      "capacity": 3,
+      "seed": 0,
+      "replay": 16,
+      "n_workers": 64,
+      "mutant": "execute_old_epoch",
+      "first_hook_failures": [
+        null,
+        null
+      ]
+    }
+  ]
+}

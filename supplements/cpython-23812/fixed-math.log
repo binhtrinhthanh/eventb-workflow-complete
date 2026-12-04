@@ -1,0 +1,238 @@
+running build
+running build_ext
+warning: openssl 0x00000000 is too old for _hashlib
+INFO: Can't locate Tcl/Tk libs and/or headers
+building 'math' extension
+gcc -fPIC -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -O0 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=int-conversion -Werror=declaration-after-statement -I./Include -I. -IInclude -I/usr/include/x86_64-linux-gnu -I/usr/local/include -I/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Include -I/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072 -c /tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/mathmodule.c -o build/temp.linux-x86_64-3.5/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/mathmodule.o
+building '_ssl' extension
+gcc -fPIC -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -O0 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=int-conversion -Werror=declaration-after-statement -I./Include -I. -IInclude -I/usr/include/x86_64-linux-gnu -I/usr/local/include -I/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Include -I/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072 -c /tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c -o build/temp.linux-x86_64-3.5/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.o
+gcc -fPIC -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -O0 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=int-conversion -Werror=declaration-after-statement -I./Include -I. -IInclude -I/usr/include/x86_64-linux-gnu -I/usr/local/include -I/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Include -I/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072 -c /tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_math.c -o build/temp.linux-x86_64-3.5/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_math.o
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c: In function ‘newPySSLSocket’:
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:515:5: warning: ‘ERR_get_state’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  515 |     (void) ERR_get_state();
+      |     ^
+In file included from /tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:65:
+/usr/include/openssl/err.h:496:34: note: declared here
+  496 | OSSL_DEPRECATEDIN_3_0 ERR_STATE *ERR_get_state(void);
+      |                                  ^~~~~~~~~~~~~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:528:9: warning: implicit declaration of function ‘CRYPTO_add’ [-Wimplicit-function-declaration]
+  528 |         CRYPTO_add(&inbio->bio->references, 1, CRYPTO_LOCK_BIO);
+      |         ^~~~~~~~~~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:528:31: error: invalid use of incomplete typedef ‘BIO’ {aka ‘struct bio_st’}
+  528 |         CRYPTO_add(&inbio->bio->references, 1, CRYPTO_LOCK_BIO);
+      |                               ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:528:48: error: ‘CRYPTO_LOCK_BIO’ undeclared (first use in this function); did you mean ‘CRYPTO_LOCK’?
+  528 |         CRYPTO_add(&inbio->bio->references, 1, CRYPTO_LOCK_BIO);
+      |                                                ^~~~~~~~~~~~~~~
+      |                                                CRYPTO_LOCK
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:528:48: note: each undeclared identifier is reported only once for each function it appears in
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:529:32: error: invalid use of incomplete typedef ‘BIO’ {aka ‘struct bio_st’}
+  529 |         CRYPTO_add(&outbio->bio->references, 1, CRYPTO_LOCK_BIO);
+      |                                ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c: In function ‘_create_tuple_for_X509_NAME’:
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:740:35: error: invalid use of incomplete typedef ‘X509_NAME_ENTRY’ {aka ‘struct X509_name_entry_st’}
+  740 |             if (rdn_level != entry->set) {
+      |                                   ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:757:26: error: invalid use of incomplete typedef ‘X509_NAME_ENTRY’ {aka ‘struct X509_name_entry_st’}
+  757 |         rdn_level = entry->set;
+      |                          ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c: In function ‘_get_peer_alt_names’:
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:855:16: error: invalid use of incomplete typedef ‘X509_EXTENSION’ {aka ‘struct X509_extension_st’}
+  855 |         p = ext->value->data;
+      |                ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:860:33: error: invalid use of incomplete typedef ‘X509_EXTENSION’ {aka ‘struct X509_extension_st’}
+  860 |                              ext->value->length,
+      |                                 ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:866:31: error: invalid use of incomplete typedef ‘X509_EXTENSION’ {aka ‘struct X509_extension_st’}
+  866 |                            ext->value->length));
+      |                               ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:927:17: warning: ‘ASN1_STRING_data’ is deprecated: Since OpenSSL 1.1.0 [-Wdeprecated-declarations]
+  927 |                 v = PyUnicode_FromStringAndSize((char *)ASN1_STRING_data(as),
+      |                 ^
+In file included from /usr/include/openssl/rsa.h:21,
+                 from /tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:59:
+/usr/include/openssl/asn1.h:671:40: note: declared here
+  671 | OSSL_DEPRECATEDIN_1_1_0 unsigned char *ASN1_STRING_data(ASN1_STRING *x);
+      |                                        ^~~~~~~~~~~~~~~~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c: In function ‘_get_crl_dp’:
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:1080:22: error: invalid use of incomplete typedef ‘X509’ {aka ‘struct x509_st’}
+ 1080 |     dps = certificate->crldp;
+      |                      ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c: In function ‘_ssl__SSLSocket_shared_ciphers_impl’:
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:1459:23: error: invalid use of incomplete typedef ‘SSL_SESSION’ {aka ‘struct ssl_session_st’}
+ 1459 |     if (!sess || !sess->ciphers)
+      |                       ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:1461:19: error: invalid use of incomplete typedef ‘SSL_SESSION’ {aka ‘struct ssl_session_st’}
+ 1461 |     ciphers = sess->ciphers;
+      |                   ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c: In function ‘_ssl__SSLSocket_compression_impl’:
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:1570:43: error: invalid use of incomplete typedef ‘COMP_METHOD’ {aka ‘const struct comp_method_st’}
+ 1570 |     if (comp_method == NULL || comp_method->type == NID_undef)
+      |                                           ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:1572:40: error: invalid use of incomplete typedef ‘COMP_METHOD’ {aka ‘const struct comp_method_st’}
+ 1572 |     short_name = OBJ_nid2sn(comp_method->type);
+      |                                        ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c: In function ‘_ssl__SSLContext_impl’:
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:2229:9: warning: ‘TLSv1_method’ is deprecated: Since OpenSSL 1.1.0 [-Wdeprecated-declarations]
+ 2229 |         ctx = SSL_CTX_new(TLSv1_method());
+      |         ^~~
+In file included from /tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:64:
+/usr/include/openssl/ssl.h:2065:50: note: declared here
+ 2065 | OSSL_DEPRECATEDIN_1_1_0 __owur const SSL_METHOD *TLSv1_method(void); /* TLSv1.0 */
+      |                                                  ^~~~~~~~~~~~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:2232:9: warning: ‘TLSv1_1_method’ is deprecated: Since OpenSSL 1.1.0 [-Wdeprecated-declarations]
+ 2232 |         ctx = SSL_CTX_new(TLSv1_1_method());
+      |         ^~~
+/usr/include/openssl/ssl.h:2073:50: note: declared here
+ 2073 | OSSL_DEPRECATEDIN_1_1_0 __owur const SSL_METHOD *TLSv1_1_method(void); /* TLSv1.1 */
+      |                                                  ^~~~~~~~~~~~~~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:2234:9: warning: ‘TLSv1_2_method’ is deprecated: Since OpenSSL 1.1.0 [-Wdeprecated-declarations]
+ 2234 |         ctx = SSL_CTX_new(TLSv1_2_method());
+      |         ^~~
+/usr/include/openssl/ssl.h:2081:50: note: declared here
+ 2081 | OSSL_DEPRECATEDIN_1_1_0 __owur const SSL_METHOD *TLSv1_2_method(void); /* TLSv1.2 */
+      |                                                  ^~~~~~~~~~~~~~
+gcc -shared -O0 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=int-conversion build/temp.linux-x86_64-3.5/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/mathmodule.o build/temp.linux-x86_64-3.5/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_math.o -L/usr/lib/x86_64-linux-gnu -L/usr/local/lib -lm -o build/lib.linux-x86_64-3.5/math.cpython-35m-x86_64-linux-gnu.so
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:2242:27: warning: implicit declaration of function ‘SSLv2_method’; did you mean ‘SSLv23_method’? [-Wimplicit-function-declaration]
+ 2242 |         ctx = SSL_CTX_new(SSLv2_method());
+      |                           ^~~~~~~~~~~~
+      |                           SSLv23_method
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:2242:27: warning: passing argument 1 of ‘SSL_CTX_new’ makes pointer from integer without a cast [-Wint-conversion]
+ 2242 |         ctx = SSL_CTX_new(SSLv2_method());
+      |                           ^~~~~~~~~~~~~~
+      |                           |
+      |                           int
+/usr/include/openssl/ssl.h:1623:47: note: expected ‘const SSL_METHOD *’ {aka ‘const struct ssl_method_st *’} but argument is of type ‘int’
+ 1623 | __owur SSL_CTX *SSL_CTX_new(const SSL_METHOD *meth);
+      |                             ~~~~~~~~~~~~~~~~~~^~~~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c: In function ‘get_verify_flags’:
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:2560:46: error: invalid use of incomplete typedef ‘X509_STORE’ {aka ‘struct x509_store_st’}
+ 2560 |     flags = X509_VERIFY_PARAM_get_flags(store->param);
+      |                                              ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c: In function ‘set_verify_flags’:
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:2573:46: error: invalid use of incomplete typedef ‘X509_STORE’ {aka ‘struct x509_store_st’}
+ 2573 |     flags = X509_VERIFY_PARAM_get_flags(store->param);
+      |                                              ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:2577:49: error: invalid use of incomplete typedef ‘X509_STORE’ {aka ‘struct x509_store_st’}
+ 2577 |         if (!X509_VERIFY_PARAM_clear_flags(store->param, clear)) {
+      |                                                 ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:2583:47: error: invalid use of incomplete typedef ‘X509_STORE’ {aka ‘struct x509_store_st’}
+ 2583 |         if (!X509_VERIFY_PARAM_set_flags(store->param, set)) {
+      |                                               ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c: In function ‘_ssl__SSLContext_load_cert_chain_impl’:
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:2760:48: error: invalid use of incomplete typedef ‘SSL_CTX’ {aka ‘struct ssl_ctx_st’}
+ 2760 |     pem_password_cb *orig_passwd_cb = self->ctx->default_passwd_callback;
+      |                                                ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:2761:43: error: invalid use of incomplete typedef ‘SSL_CTX’ {aka ‘struct ssl_ctx_st’}
+ 2761 |     void *orig_passwd_userdata = self->ctx->default_passwd_callback_userdata;
+      |                                           ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c: In function ‘_add_ca_certs’:
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:2888:47: error: invalid use of incomplete typedef ‘SSL_CTX’ {aka ‘struct ssl_ctx_st’}
+ 2888 |                                      self->ctx->default_passwd_callback,
+      |                                               ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:2889:47: error: invalid use of incomplete typedef ‘SSL_CTX’ {aka ‘struct ssl_ctx_st’}
+ 2889 |                                      self->ctx->default_passwd_callback_userdata);
+      |                                               ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c: In function ‘_ssl__SSLContext_load_dh_params’:
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:3070:5: warning: ‘PEM_read_DHparams’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+ 3070 |     dh = PEM_read_DHparams(f, NULL, NULL, NULL);
+      |     ^~
+In file included from /tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:63:
+/usr/include/openssl/pem.h:479:1: note: declared here
+  479 | DECLARE_PEM_rw_attr(OSSL_DEPRECATEDIN_3_0, DHparams, DH)
+      | ^~~~~~~~~~~~~~~~~~~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:3085:5: warning: ‘DH_free’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+ 3085 |     DH_free(dh);
+      |     ^~~~~~~
+In file included from /usr/include/openssl/dsa.h:31,
+                 from /usr/include/openssl/x509.h:39,
+                 from /tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:61:
+/usr/include/openssl/dh.h:211:28: note: declared here
+  211 | OSSL_DEPRECATEDIN_3_0 void DH_free(DH *dh);
+      |                            ^~~~~~~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c: In function ‘_ssl__SSLContext_set_ecdh_curve’:
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:3237:5: warning: ‘EC_KEY_new_by_curve_name’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+ 3237 |     key = EC_KEY_new_by_curve_name(nid);
+      |     ^~~
+In file included from /usr/include/openssl/x509.h:35:
+/usr/include/openssl/ec.h:1009:31: note: declared here
+ 1009 | OSSL_DEPRECATEDIN_3_0 EC_KEY *EC_KEY_new_by_curve_name(int nid);
+      |                               ^~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:3243:5: warning: ‘EC_KEY_free’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+ 3243 |     EC_KEY_free(key);
+      |     ^~~~~~~~~~~
+/usr/include/openssl/ec.h:1014:28: note: declared here
+ 1014 | OSSL_DEPRECATEDIN_3_0 void EC_KEY_free(EC_KEY *key);
+      |                            ^~~~~~~~~~~
+In file included from /usr/include/openssl/x509.h:494:
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c: In function ‘_ssl__SSLContext_cert_store_stats_impl’:
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:3419:45: error: invalid use of incomplete typedef ‘X509_STORE’ {aka ‘struct x509_store_st’}
+ 3419 |     for (i = 0; i < sk_X509_OBJECT_num(store->objs); i++) {
+      |                                             ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:3420:41: error: invalid use of incomplete typedef ‘X509_STORE’ {aka ‘struct x509_store_st’}
+ 3420 |         obj = sk_X509_OBJECT_value(store->objs, i);
+      |                                         ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:3421:20: error: invalid use of incomplete typedef ‘X509_OBJECT’ {aka ‘struct x509_object_st’}
+ 3421 |         switch (obj->type) {
+      |                    ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:3424:38: error: invalid use of incomplete typedef ‘X509_OBJECT’ {aka ‘struct x509_object_st’}
+ 3424 |                 if (X509_check_ca(obj->data.x509)) {
+      |                                      ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:3431:18: error: ‘X509_LU_PKEY’ undeclared (first use in this function); did you mean ‘X509_PKEY’?
+ 3431 |             case X509_LU_PKEY:
+      |                  ^~~~~~~~~~~~
+      |                  X509_PKEY
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c: In function ‘_ssl__SSLContext_get_ca_certs_impl’:
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:3471:45: error: invalid use of incomplete typedef ‘X509_STORE’ {aka ‘struct x509_store_st’}
+ 3471 |     for (i = 0; i < sk_X509_OBJECT_num(store->objs); i++) {
+      |                                             ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:3475:41: error: invalid use of incomplete typedef ‘X509_STORE’ {aka ‘struct x509_store_st’}
+ 3475 |         obj = sk_X509_OBJECT_value(store->objs, i);
+      |                                         ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:3476:16: error: invalid use of incomplete typedef ‘X509_OBJECT’ {aka ‘struct x509_object_st’}
+ 3476 |         if (obj->type != X509_LU_X509) {
+      |                ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:3481:19: error: invalid use of incomplete typedef ‘X509_OBJECT’ {aka ‘struct x509_object_st’}
+ 3481 |         cert = obj->data.x509;
+      |                   ^~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c: In function ‘PySSL_RAND’:
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:3849:9: warning: ‘RAND_pseudo_bytes’ is deprecated: Since OpenSSL 1.1.0 [-Wdeprecated-declarations]
+ 3849 |         ok = RAND_pseudo_bytes((unsigned char*)PyBytes_AS_STRING(bytes), len);
+      |         ^~
+In file included from /tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:66:
+/usr/include/openssl/rand.h:81:29: note: declared here
+   81 | OSSL_DEPRECATEDIN_1_1_0 int RAND_pseudo_bytes(unsigned char *buf, int num);
+      |                             ^~~~~~~~~~~~~~~~~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c: At top level:
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:4364:13: warning: ‘_ssl_thread_locking_function’ defined but not used [-Wunused-function]
+ 4364 | static void _ssl_thread_locking_function
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Modules/_ssl.c:4351:1: warning: ‘_ssl_threadid_callback’ defined but not used [-Wunused-function]
+ 4351 | _ssl_threadid_callback(CRYPTO_THREADID *id)
+      | ^~~~~~~~~~~~~~~~~~~~~~
+
+Python build finished successfully!
+The necessary bits to build these optional modules were not found:
+_bz2                  _curses               _curses_panel      
+_dbm                  _gdbm                 _hashlib           
+_lzma                 _sqlite3              _tkinter           
+nis                   readline                                 
+To find the necessary bits, look in setup.py in detect_modules() for the module's name.
+
+
+Failed to build these modules:
+_ssl                                                           
+
+running build_scripts
+copying and adjusting /tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Tools/scripts/pydoc3 -> build/scripts-3.5
+copying and adjusting /tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Tools/scripts/idle3 -> build/scripts-3.5
+copying and adjusting /tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Tools/scripts/2to3 -> build/scripts-3.5
+copying and adjusting /tmp/historical-workflow/cpython-22506d24ee1a82fc9e5d268645113d1256114072/Tools/scripts/pyvenv -> build/scripts-3.5
+changing mode of build/scripts-3.5/pydoc3 from 644 to 755
+changing mode of build/scripts-3.5/idle3 from 644 to 755
+changing mode of build/scripts-3.5/2to3 from 644 to 755
+changing mode of build/scripts-3.5/pyvenv from 644 to 755
+renaming build/scripts-3.5/pydoc3 to build/scripts-3.5/pydoc3.5
+renaming build/scripts-3.5/idle3 to build/scripts-3.5/idle3.5
+renaming build/scripts-3.5/2to3 to build/scripts-3.5/2to3-3.5
+renaming build/scripts-3.5/pyvenv to build/scripts-3.5/pyvenv-3.5

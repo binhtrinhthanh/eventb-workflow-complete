@@ -1,0 +1,1277 @@
+{
+  "artifact_commit": "52a229fb53e661bcc6720c71f6f14baa847133d5",
+  "seeds": 50,
+  "budget": 16,
+  "legal_application_orders": 3,
+  "target_pairs": [
+    [
+      "Cancel",
+      "Resume"
+    ]
+  ],
+  "revisions": {
+    "buggy": {
+      "revision": "40c0ce472e560ba9514300e800e4be020931a45f",
+      "runtime": "3.5.0b4+",
+      "directed": [
+        {
+          "recovered": [
+            2
+          ],
+          "steps": [
+            {
+              "observation": "reader blocked",
+              "action": "Register"
+            },
+            {
+              "observation": "published 1,2",
+              "action": "Publish"
+            },
+            {
+              "observation": true,
+              "action": "Cancel"
+            },
+            {
+              "observation": "cancelled",
+              "action": "Resume"
+            }
+          ],
+          "violation": true,
+          "delivered": [],
+          "order": [
+            "Register",
+            "Publish",
+            "Cancel",
+            "Resume"
+          ],
+          "reader_cancelled": true
+        },
+        {
+          "recovered": [
+            2
+          ],
+          "steps": [
+            {
+              "observation": "reader blocked",
+              "action": "Register"
+            },
+            {
+              "observation": "published 1,2",
+              "action": "Publish"
+            },
+            {
+              "observation": 1,
+              "action": "Resume"
+            },
+            {
+              "observation": false,
+              "action": "Cancel"
+            }
+          ],
+          "violation": false,
+          "delivered": [
+            1
+          ],
+          "order": [
+            "Register",
+            "Publish",
+            "Resume",
+            "Cancel"
+          ],
+          "reader_cancelled": false
+        },
+        {
+          "recovered": [
+            1,
+            2
+          ],
+          "steps": [
+            {
+              "observation": "reader blocked",
+              "action": "Register"
+            },
+            {
+              "observation": true,
+              "action": "Cancel"
+            },
+            {
+              "observation": "published 1,2",
+              "action": "Publish"
+            },
+            {
+              "observation": "cancelled",
+              "action": "Resume"
+            }
+          ],
+          "violation": false,
+          "delivered": [],
+          "order": [
+            "Register",
+            "Cancel",
+            "Publish",
+            "Resume"
+          ],
+          "reader_cancelled": true
+        }
+      ],
+      "methods": {
+        "model_conflicts": {
+          "detected_suites": {
+            "1": 19,
+            "2": 32,
+            "4": 41,
+            "8": 49,
+            "16": 50
+          },
+          "faulting_replays": 249,
+          "rows": [
+            {
+              "seed": 0,
+              "first_detection": 1,
+              "faulting_replays": 7
+            },
+            {
+              "seed": 1,
+              "first_detection": 1,
+              "faulting_replays": 7
+            },
+            {
+              "seed": 2,
+              "first_detection": 4,
+              "faulting_replays": 5
+            },
+            {
+              "seed": 3,
+              "first_detection": 3,
+              "faulting_replays": 4
+            },
+            {
+              "seed": 4,
+              "first_detection": 1,
+              "faulting_replays": 5
+            },
+            {
+              "seed": 5,
+              "first_detection": 4,
+              "faulting_replays": 4
+            },
+            {
+              "seed": 6,
+              "first_detection": 6,
+              "faulting_replays": 2
+            },
+            {
+              "seed": 7,
+              "first_detection": 2,
+              "faulting_replays": 5
+            },
+            {
+              "seed": 8,
+              "first_detection": 2,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 9,
+              "first_detection": 3,
+              "faulting_replays": 7
+            },
+            {
+              "seed": 10,
+              "first_detection": 5,
+              "faulting_replays": 4
+            },
+            {
+              "seed": 11,
+              "first_detection": 3,
+              "faulting_replays": 7
+            },
+            {
+              "seed": 12,
+              "first_detection": 1,
+              "faulting_replays": 4
+            },
+            {
+              "seed": 13,
+              "first_detection": 2,
+              "faulting_replays": 2
+            },
+            {
+              "seed": 14,
+              "first_detection": 1,
+              "faulting_replays": 5
+            },
+            {
+              "seed": 15,
+              "first_detection": 2,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 16,
+              "first_detection": 1,
+              "faulting_replays": 5
+            },
+            {
+              "seed": 17,
+              "first_detection": 3,
+              "faulting_replays": 7
+            },
+            {
+              "seed": 18,
+              "first_detection": 3,
+              "faulting_replays": 2
+            },
+            {
+              "seed": 19,
+              "first_detection": 1,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 20,
+              "first_detection": 2,
+              "faulting_replays": 7
+            },
+            {
+              "seed": 21,
+              "first_detection": 1,
+              "faulting_replays": 3
+            },
+            {
+              "seed": 22,
+              "first_detection": 9,
+              "faulting_replays": 3
+            },
+            {
+              "seed": 23,
+              "first_detection": 1,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 24,
+              "first_detection": 5,
+              "faulting_replays": 4
+            },
+            {
+              "seed": 25,
+              "first_detection": 1,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 26,
+              "first_detection": 2,
+              "faulting_replays": 9
+            },
+            {
+              "seed": 27,
+              "first_detection": 5,
+              "faulting_replays": 4
+            },
+            {
+              "seed": 28,
+              "first_detection": 2,
+              "faulting_replays": 7
+            },
+            {
+              "seed": 29,
+              "first_detection": 1,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 30,
+              "first_detection": 2,
+              "faulting_replays": 4
+            },
+            {
+              "seed": 31,
+              "first_detection": 2,
+              "faulting_replays": 9
+            },
+            {
+              "seed": 32,
+              "first_detection": 4,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 33,
+              "first_detection": 6,
+              "faulting_replays": 2
+            },
+            {
+              "seed": 34,
+              "first_detection": 1,
+              "faulting_replays": 3
+            },
+            {
+              "seed": 35,
+              "first_detection": 1,
+              "faulting_replays": 7
+            },
+            {
+              "seed": 36,
+              "first_detection": 7,
+              "faulting_replays": 3
+            },
+            {
+              "seed": 37,
+              "first_detection": 4,
+              "faulting_replays": 4
+            },
+            {
+              "seed": 38,
+              "first_detection": 1,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 39,
+              "first_detection": 6,
+              "faulting_replays": 4
+            },
+            {
+              "seed": 40,
+              "first_detection": 8,
+              "faulting_replays": 3
+            },
+            {
+              "seed": 41,
+              "first_detection": 1,
+              "faulting_replays": 7
+            },
+            {
+              "seed": 42,
+              "first_detection": 2,
+              "faulting_replays": 1
+            },
+            {
+              "seed": 43,
+              "first_detection": 1,
+              "faulting_replays": 5
+            },
+            {
+              "seed": 44,
+              "first_detection": 2,
+              "faulting_replays": 2
+            },
+            {
+              "seed": 45,
+              "first_detection": 2,
+              "faulting_replays": 8
+            },
+            {
+              "seed": 46,
+              "first_detection": 2,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 47,
+              "first_detection": 1,
+              "faulting_replays": 5
+            },
+            {
+              "seed": 48,
+              "first_detection": 1,
+              "faulting_replays": 5
+            },
+            {
+              "seed": 49,
+              "first_detection": 1,
+              "faulting_replays": 4
+            }
+          ]
+        },
+        "random": {
+          "detected_suites": {
+            "1": 21,
+            "2": 30,
+            "4": 42,
+            "8": 49,
+            "16": 50
+          },
+          "faulting_replays": 258,
+          "rows": [
+            {
+              "seed": 0,
+              "first_detection": 2,
+              "faulting_replays": 8
+            },
+            {
+              "seed": 1,
+              "first_detection": 3,
+              "faulting_replays": 4
+            },
+            {
+              "seed": 2,
+              "first_detection": 4,
+              "faulting_replays": 4
+            },
+            {
+              "seed": 3,
+              "first_detection": 3,
+              "faulting_replays": 3
+            },
+            {
+              "seed": 4,
+              "first_detection": 12,
+              "faulting_replays": 2
+            },
+            {
+              "seed": 5,
+              "first_detection": 1,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 6,
+              "first_detection": 1,
+              "faulting_replays": 3
+            },
+            {
+              "seed": 7,
+              "first_detection": 1,
+              "faulting_replays": 4
+            },
+            {
+              "seed": 8,
+              "first_detection": 1,
+              "faulting_replays": 8
+            },
+            {
+              "seed": 9,
+              "first_detection": 1,
+              "faulting_replays": 12
+            },
+            {
+              "seed": 10,
+              "first_detection": 8,
+              "faulting_replays": 2
+            },
+            {
+              "seed": 11,
+              "first_detection": 1,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 12,
+              "first_detection": 5,
+              "faulting_replays": 5
+            },
+            {
+              "seed": 13,
+              "first_detection": 1,
+              "faulting_replays": 5
+            },
+            {
+              "seed": 14,
+              "first_detection": 3,
+              "faulting_replays": 4
+            },
+            {
+              "seed": 15,
+              "first_detection": 1,
+              "faulting_replays": 1
+            },
+            {
+              "seed": 16,
+              "first_detection": 3,
+              "faulting_replays": 7
+            },
+            {
+              "seed": 17,
+              "first_detection": 3,
+              "faulting_replays": 1
+            },
+            {
+              "seed": 18,
+              "first_detection": 3,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 19,
+              "first_detection": 5,
+              "faulting_replays": 1
+            },
+            {
+              "seed": 20,
+              "first_detection": 1,
+              "faulting_replays": 5
+            },
+            {
+              "seed": 21,
+              "first_detection": 4,
+              "faulting_replays": 5
+            },
+            {
+              "seed": 22,
+              "first_detection": 1,
+              "faulting_replays": 9
+            },
+            {
+              "seed": 23,
+              "first_detection": 2,
+              "faulting_replays": 7
+            },
+            {
+              "seed": 24,
+              "first_detection": 1,
+              "faulting_replays": 4
+            },
+            {
+              "seed": 25,
+              "first_detection": 2,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 26,
+              "first_detection": 1,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 27,
+              "first_detection": 1,
+              "faulting_replays": 7
+            },
+            {
+              "seed": 28,
+              "first_detection": 2,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 29,
+              "first_detection": 7,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 30,
+              "first_detection": 2,
+              "faulting_replays": 2
+            },
+            {
+              "seed": 31,
+              "first_detection": 1,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 32,
+              "first_detection": 1,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 33,
+              "first_detection": 6,
+              "faulting_replays": 3
+            },
+            {
+              "seed": 34,
+              "first_detection": 5,
+              "faulting_replays": 4
+            },
+            {
+              "seed": 35,
+              "first_detection": 2,
+              "faulting_replays": 7
+            },
+            {
+              "seed": 36,
+              "first_detection": 1,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 37,
+              "first_detection": 2,
+              "faulting_replays": 7
+            },
+            {
+              "seed": 38,
+              "first_detection": 4,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 39,
+              "first_detection": 1,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 40,
+              "first_detection": 1,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 41,
+              "first_detection": 2,
+              "faulting_replays": 7
+            },
+            {
+              "seed": 42,
+              "first_detection": 1,
+              "faulting_replays": 8
+            },
+            {
+              "seed": 43,
+              "first_detection": 3,
+              "faulting_replays": 7
+            },
+            {
+              "seed": 44,
+              "first_detection": 1,
+              "faulting_replays": 4
+            },
+            {
+              "seed": 45,
+              "first_detection": 3,
+              "faulting_replays": 4
+            },
+            {
+              "seed": 46,
+              "first_detection": 1,
+              "faulting_replays": 6
+            },
+            {
+              "seed": 47,
+              "first_detection": 4,
+              "faulting_replays": 2
+            },
+            {
+              "seed": 48,
+              "first_detection": 2,
+              "faulting_replays": 5
+            },
+            {
+              "seed": 49,
+              "first_detection": 6,
+              "faulting_replays": 3
+            }
+          ]
+        }
+      }
+    },
+    "fixed": {
+      "revision": "22506d24ee1a82fc9e5d268645113d1256114072",
+      "runtime": "3.5.0b4+",
+      "directed": [
+        {
+          "violation": false,
+          "delivered": [],
+          "order": [
+            "Register",
+            "Publish",
+            "Cancel",
+            "Resume"
+          ],
+          "reader_cancelled": true,
+          "recovered": [
+            1,
+            2
+          ],
+          "steps": [
+            {
+              "action": "Register",
+              "observation": "reader blocked"
+            },
+            {
+              "action": "Publish",
+              "observation": "published 1,2"
+            },
+            {
+              "action": "Cancel",
+              "observation": true
+            },
+            {
+              "action": "Resume",
+              "observation": "cancelled"
+            }
+          ]
+        },
+        {
+          "violation": false,
+          "delivered": [
+            1
+          ],
+          "order": [
+            "Register",
+            "Publish",
+            "Resume",
+            "Cancel"
+          ],
+          "reader_cancelled": false,
+          "recovered": [
+            2
+          ],
+          "steps": [
+            {
+              "action": "Register",
+              "observation": "reader blocked"
+            },
+            {
+              "action": "Publish",
+              "observation": "published 1,2"
+            },
+            {
+              "action": "Resume",
+              "observation": 1
+            },
+            {
+              "action": "Cancel",
+              "observation": false
+            }
+          ]
+        },
+        {
+          "violation": false,
+          "delivered": [],
+          "order": [
+            "Register",
+            "Cancel",
+            "Publish",
+            "Resume"
+          ],
+          "reader_cancelled": true,
+          "recovered": [
+            1,
+            2
+          ],
+          "steps": [
+            {
+              "action": "Register",
+              "observation": "reader blocked"
+            },
+            {
+              "action": "Cancel",
+              "observation": true
+            },
+            {
+              "action": "Publish",
+              "observation": "published 1,2"
+            },
+            {
+              "action": "Resume",
+              "observation": "cancelled"
+            }
+          ]
+        }
+      ],
+      "methods": {
+        "model_conflicts": {
+          "detected_suites": {
+            "1": 0,
+            "2": 0,
+            "4": 0,
+            "8": 0,
+            "16": 0
+          },
+          "faulting_replays": 0,
+          "rows": [
+            {
+              "seed": 0,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 1,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 2,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 3,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 4,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 5,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 6,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 7,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 8,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 9,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 10,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 11,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 12,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 13,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 14,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 15,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 16,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 17,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 18,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 19,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 20,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 21,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 22,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 23,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 24,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 25,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 26,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 27,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 28,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 29,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 30,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 31,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 32,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 33,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 34,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 35,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 36,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 37,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 38,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 39,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 40,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 41,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 42,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 43,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 44,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 45,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 46,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 47,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 48,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 49,
+              "first_detection": null,
+              "faulting_replays": 0
+            }
+          ]
+        },
+        "random": {
+          "detected_suites": {
+            "1": 0,
+            "2": 0,
+            "4": 0,
+            "8": 0,
+            "16": 0
+          },
+          "faulting_replays": 0,
+          "rows": [
+            {
+              "seed": 0,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 1,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 2,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 3,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 4,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 5,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 6,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 7,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 8,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 9,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 10,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 11,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 12,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 13,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 14,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 15,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 16,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 17,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 18,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 19,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 20,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 21,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 22,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 23,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 24,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 25,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 26,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 27,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 28,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 29,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 30,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 31,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 32,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 33,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 34,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 35,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 36,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 37,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 38,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 39,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 40,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 41,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 42,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 43,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 44,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 45,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 46,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 47,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 48,
+              "first_detection": null,
+              "faulting_replays": 0
+            },
+            {
+              "seed": 49,
+              "first_detection": null,
+              "faulting_replays": 0
+            }
+          ]
+        }
+      }
+    }
+  }
+}

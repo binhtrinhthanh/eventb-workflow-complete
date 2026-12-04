@@ -1,0 +1,546 @@
+{
+  "order": [
+    [
+      0,
+      "reserve",
+      "probe"
+    ],
+    [
+      0,
+      "reserve",
+      "apply"
+    ],
+    [
+      0,
+      "execute",
+      "probe"
+    ],
+    [
+      0,
+      "handoff",
+      "probe"
+    ],
+    [
+      0,
+      "handoff",
+      "apply"
+    ],
+    [
+      0,
+      "execute",
+      "apply"
+    ],
+    [
+      0,
+      "execute_epoch1",
+      "probe"
+    ],
+    [
+      0,
+      "execute_epoch1",
+      "apply"
+    ],
+    [
+      0,
+      "ack",
+      "probe"
+    ],
+    [
+      0,
+      "ack",
+      "apply"
+    ],
+    [
+      0,
+      "ack_epoch1",
+      "probe"
+    ],
+    [
+      0,
+      "ack_epoch1",
+      "apply"
+    ],
+    [
+      0,
+      "retry_reserve",
+      "probe"
+    ],
+    [
+      0,
+      "retry_reserve",
+      "apply"
+    ],
+    [
+      0,
+      "retry_execute",
+      "probe"
+    ],
+    [
+      0,
+      "retry_execute",
+      "apply"
+    ],
+    [
+      0,
+      "release",
+      "probe"
+    ],
+    [
+      0,
+      "release",
+      "apply"
+    ],
+    [
+      0,
+      "expiry",
+      "probe"
+    ],
+    [
+      0,
+      "expiry",
+      "apply"
+    ]
+  ],
+  "rejected_edge_reversals": 18,
+  "traces": {
+    "reference": [
+      {
+        "index": 2,
+        "operation": "reserve",
+        "request": 0,
+        "epoch": 0,
+        "expected": true,
+        "accepted": true,
+        "state_match": true,
+        "effects": [],
+        "audit": []
+      },
+      {
+        "index": 5,
+        "operation": "handoff",
+        "request": 0,
+        "epoch": 0,
+        "expected": true,
+        "accepted": true,
+        "state_match": true,
+        "effects": [],
+        "audit": []
+      },
+      {
+        "index": 6,
+        "operation": "execute",
+        "request": 0,
+        "epoch": 0,
+        "expected": false,
+        "accepted": false,
+        "state_match": true,
+        "effects": [],
+        "audit": []
+      },
+      {
+        "index": 8,
+        "operation": "execute_epoch1",
+        "request": 0,
+        "epoch": 1,
+        "expected": true,
+        "accepted": true,
+        "state_match": true,
+        "effects": [
+          [
+            "effect",
+            0,
+            1,
+            1,
+            1
+          ]
+        ],
+        "audit": []
+      },
+      {
+        "index": 10,
+        "operation": "ack",
+        "request": 0,
+        "epoch": 0,
+        "expected": false,
+        "accepted": false,
+        "state_match": true,
+        "effects": [],
+        "audit": []
+      },
+      {
+        "index": 12,
+        "operation": "ack_epoch1",
+        "request": 0,
+        "epoch": 1,
+        "expected": true,
+        "accepted": true,
+        "state_match": true,
+        "effects": [
+          [
+            "ack",
+            0,
+            1,
+            1
+          ]
+        ],
+        "audit": []
+      },
+      {
+        "index": 14,
+        "operation": "retry_reserve",
+        "request": 0,
+        "epoch": 0,
+        "expected": false,
+        "accepted": false,
+        "state_match": true,
+        "effects": [],
+        "audit": []
+      },
+      {
+        "index": 16,
+        "operation": "retry_execute",
+        "request": 0,
+        "epoch": 0,
+        "expected": false,
+        "accepted": false,
+        "state_match": true,
+        "effects": [],
+        "audit": []
+      },
+      {
+        "index": 18,
+        "operation": "release",
+        "request": 0,
+        "epoch": 0,
+        "expected": true,
+        "accepted": true,
+        "state_match": true,
+        "effects": [],
+        "audit": []
+      },
+      {
+        "index": 20,
+        "operation": "expiry",
+        "request": 0,
+        "epoch": 0,
+        "expected": false,
+        "accepted": false,
+        "state_match": true,
+        "effects": [],
+        "audit": []
+      }
+    ],
+    "execute_cached": [
+      {
+        "index": 2,
+        "operation": "reserve",
+        "request": 0,
+        "epoch": 0,
+        "expected": true,
+        "accepted": true,
+        "state_match": true,
+        "effects": [],
+        "audit": []
+      },
+      {
+        "index": 5,
+        "operation": "handoff",
+        "request": 0,
+        "epoch": 0,
+        "expected": true,
+        "accepted": true,
+        "state_match": true,
+        "effects": [],
+        "audit": []
+      },
+      {
+        "index": 6,
+        "operation": "execute",
+        "request": 0,
+        "epoch": 0,
+        "expected": false,
+        "accepted": true,
+        "state_match": false,
+        "effects": [
+          [
+            "effect",
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "audit": [
+          "stale_execution"
+        ]
+      }
+    ],
+    "execute_old_epoch": [
+      {
+        "index": 2,
+        "operation": "reserve",
+        "request": 0,
+        "epoch": 0,
+        "expected": true,
+        "accepted": true,
+        "state_match": true,
+        "effects": [],
+        "audit": []
+      },
+      {
+        "index": 5,
+        "operation": "handoff",
+        "request": 0,
+        "epoch": 0,
+        "expected": true,
+        "accepted": true,
+        "state_match": true,
+        "effects": [],
+        "audit": []
+      },
+      {
+        "index": 6,
+        "operation": "execute",
+        "request": 0,
+        "epoch": 0,
+        "expected": false,
+        "accepted": true,
+        "state_match": false,
+        "effects": [
+          [
+            "effect",
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "audit": [
+          "stale_execution"
+        ]
+      }
+    ],
+    "ack_old_epoch": [
+      {
+        "index": 2,
+        "operation": "reserve",
+        "request": 0,
+        "epoch": 0,
+        "expected": true,
+        "accepted": true,
+        "state_match": true,
+        "effects": [],
+        "audit": []
+      },
+      {
+        "index": 5,
+        "operation": "handoff",
+        "request": 0,
+        "epoch": 0,
+        "expected": true,
+        "accepted": true,
+        "state_match": true,
+        "effects": [],
+        "audit": []
+      },
+      {
+        "index": 6,
+        "operation": "execute",
+        "request": 0,
+        "epoch": 0,
+        "expected": false,
+        "accepted": false,
+        "state_match": true,
+        "effects": [],
+        "audit": []
+      },
+      {
+        "index": 8,
+        "operation": "execute_epoch1",
+        "request": 0,
+        "epoch": 1,
+        "expected": true,
+        "accepted": true,
+        "state_match": true,
+        "effects": [
+          [
+            "effect",
+            0,
+            1,
+            1,
+            1
+          ]
+        ],
+        "audit": []
+      },
+      {
+        "index": 10,
+        "operation": "ack",
+        "request": 0,
+        "epoch": 0,
+        "expected": false,
+        "accepted": true,
+        "state_match": false,
+        "effects": [
+          [
+            "ack",
+            0,
+            0,
+            1
+          ]
+        ],
+        "audit": [
+          "stale_ack"
+        ]
+      }
+    ],
+    "duplicate_effect": [
+      {
+        "index": 2,
+        "operation": "reserve",
+        "request": 0,
+        "epoch": 0,
+        "expected": true,
+        "accepted": true,
+        "state_match": true,
+        "effects": [],
+        "audit": []
+      },
+      {
+        "index": 5,
+        "operation": "handoff",
+        "request": 0,
+        "epoch": 0,
+        "expected": true,
+        "accepted": true,
+        "state_match": true,
+        "effects": [],
+        "audit": []
+      },
+      {
+        "index": 6,
+        "operation": "execute",
+        "request": 0,
+        "epoch": 0,
+        "expected": false,
+        "accepted": false,
+        "state_match": true,
+        "effects": [],
+        "audit": []
+      },
+      {
+        "index": 8,
+        "operation": "execute_epoch1",
+        "request": 0,
+        "epoch": 1,
+        "expected": true,
+        "accepted": true,
+        "state_match": true,
+        "effects": [
+          [
+            "effect",
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            "effect",
+            0,
+            1,
+            1,
+            1
+          ]
+        ],
+        "audit": [
+          "duplicate_effect"
+        ]
+      },
+      {
+        "index": 10,
+        "operation": "ack",
+        "request": 0,
+        "epoch": 0,
+        "expected": false,
+        "accepted": false,
+        "state_match": true,
+        "effects": [],
+        "audit": [
+          "duplicate_effect"
+        ]
+      },
+      {
+        "index": 12,
+        "operation": "ack_epoch1",
+        "request": 0,
+        "epoch": 1,
+        "expected": true,
+        "accepted": true,
+        "state_match": true,
+        "effects": [
+          [
+            "ack",
+            0,
+            1,
+            1
+          ]
+        ],
+        "audit": [
+          "duplicate_effect"
+        ]
+      },
+      {
+        "index": 14,
+        "operation": "retry_reserve",
+        "request": 0,
+        "epoch": 0,
+        "expected": false,
+        "accepted": false,
+        "state_match": true,
+        "effects": [],
+        "audit": [
+          "duplicate_effect"
+        ]
+      },
+      {
+        "index": 16,
+        "operation": "retry_execute",
+        "request": 0,
+        "epoch": 0,
+        "expected": false,
+        "accepted": false,
+        "state_match": true,
+        "effects": [],
+        "audit": [
+          "duplicate_effect"
+        ]
+      },
+      {
+        "index": 18,
+        "operation": "release",
+        "request": 0,
+        "epoch": 0,
+        "expected": true,
+        "accepted": true,
+        "state_match": true,
+        "effects": [],
+        "audit": [
+          "duplicate_effect"
+        ]
+      },
+      {
+        "index": 20,
+        "operation": "expiry",
+        "request": 0,
+        "epoch": 0,
+        "expected": false,
+        "accepted": false,
+        "state_match": true,
+        "effects": [],
+        "audit": [
+          "duplicate_effect"
+        ]
+      }
+    ]
+  }
+}

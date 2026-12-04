@@ -1,0 +1,50 @@
+% Insert as replacement text for the relevant entries in the response.
+% Retain the original reviewer concerns verbatim in the response document.
+
+\paragraph{Reviewer 3. PCT comparison and sleep-set DFS baseline.}
+\textbf{Author response.}
+We evaluated a request-priority baseline inspired by PCT, using
+one priority-demotion step per replay and selecting among the
+hooks enabled by the protocol adapter. We used the same workflow
+configurations, 50 seeds, paired checking modes, and replay
+budgets as in the principal comparison. The baseline detects
+176, 329, 377, and 399 of 550 qualified trials at budgets of 1,
+4, 8, and 16 replays, respectively, in each checking mode.
+The original PCT probability bound is stated for thread
+scheduling. Its assumptions and the fault depths have not been
+established for our adapter-constrained hook model. We therefore
+report the empirical comparison and state the scope of the
+adaptation. We also added a direct comparison with a first-leaf
+restart variant of the original DFS baseline.
+
+\textbf{Author action.}
+We clarified the design and scope of the request-priority
+baseline in Sections V-E and VI. Section V-H now compares
+the original and restart-based DFS procedures under the
+same checking modes and replay budgets.
+
+\paragraph{Reviewer 6, Comment 4. Early schedule diversity and on-demand generation.}
+\textbf{Author response.}
+We compared the original sleep-set DFS traversal with a first-leaf
+restart variant that changes the seeded ordering of hooks at
+the root while preserving the protocol constraints and the
+checking procedure. The two variants use the same first
+schedule for each seed. In the largest configuration, the
+median common prefix decreased from 123 of 128 hooks to zero.
+The median number of distinct application orders per suite
+increased from six to sixteen. At the 16-replay budget, the
+original DFS detected 269 of 550 trials in audit-only mode,
+and the restart variant detected 538. The restart variant
+reached 539 detections with conformance checking alone and
+with combined checks. This sensitivity limits the interpretation
+of the original DFS result to its traversal and budget. We
+also measured elapsed time to first detection with on-demand
+generation. The on-demand comparison verifies that the batch
+and on-demand schedules and first-detection indices agree.
+
+\textbf{Author action.}
+Section V-H now reports the paired restart comparison, prefix
+and application-order diversity, and schedule generation cost.
+Section V-J reports time to first detection with on-demand
+generation, including trials that reach the replay cap without
+a detection.

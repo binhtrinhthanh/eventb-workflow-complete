@@ -1,0 +1,9 @@
+{
+  "commit": "52a229fb53e661bcc6720c71f6f14baa847133d5",
+  "python": "3.12.16",
+  "sqlite": "3.53.1",
+  "suites": 150,
+  "reference_replays": 2400,
+  "mutant_replays": 8800,
+  "qualified_trials": 550
+}

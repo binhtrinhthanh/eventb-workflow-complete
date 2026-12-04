@@ -1,0 +1,32 @@
+% Replace only the PCT part of the R3 response. Retain R3's
+% original concern and the DFS restart and R6 entries.
+
+\textbf{Author response.}
+We added a baseline that implements the original PCT priority
+rule with depth parameter two at the workflow's hook boundaries.
+Each operation occurrence has its own thread priority. PCT draws
+a random initial permutation and one change point, executes the
+highest-priority runnable thread, and demotes the executing
+thread at that point. We retained the earlier request-priority
+baseline as a separate comparison.
+
+We checked the depth-two case by exhaustively enumerating the
+legal executions and PCT choices in an isolated two-thread
+cached-reservation control. Two ordering constraints suffice and
+no single constraint suffices. Two of the eight PCT choices
+detect the fault, giving an exact probability of $1/4$ in this
+control, compared with the lower bound $1/8$. For the full
+workflow, we report empirical results on the same configurations,
+seeds, checking modes, and replay budgets. At budget 16, PCT
+detects 323 of 550 qualified trials with conformance alone or
+combined checks and 316 with audits alone. The depth of each
+full-workflow fault under the PCT definition was not assumed.
+The first-failure indices of 224 additional controlled-worker
+replays agree with the paired hook replay.
+
+\textbf{Author action.}
+We added the PCT algorithm, the exact depth-two control, and
+the matched benchmark comparison to Section V-E. The supplementary
+artifact provides scheduling choices, first-detection results, and
+the controlled-thread cross-check. Section VI distinguishes
+operation-level PCT from the request-priority baseline.

@@ -1,0 +1,179 @@
+{
+  "z3_version": "5.4.1",
+  "smt_checks": {
+    "initial_lifecycle_invariants": "unsat",
+    "ValidateExecuteOK/lifecycle_invariants": "unsat",
+    "ValidateExecuteOK/abstract_projection": "unsat",
+    "ValidateExecuteOK/fresh_to_pending": "unsat",
+    "ValidateExecuteFail/lifecycle_invariants": "unsat",
+    "ValidateExecuteFail/abstract_projection": "unsat",
+    "ValidateExecuteFail/fresh_to_pending": "unsat",
+    "ApplyExecuteOK/lifecycle_invariants": "unsat",
+    "ApplyExecuteOK/guard_strengthening": "unsat",
+    "ApplyExecuteOK/abstract_projection": "unsat",
+    "ApplyExecuteOK/pending_to_finished": "unsat",
+    "ApplyExecuteReject/lifecycle_invariants": "unsat",
+    "ApplyExecuteReject/abstract_projection": "unsat",
+    "ApplyExecuteReject/pending_to_finished": "unsat",
+    "exclusive_and_complete_apply": "unsat",
+    "exclusive_and_complete_validation": "unsat",
+    "cached_epoch_zero_cannot_commit_after_transfer": "unsat"
+  },
+  "finite_instances": [
+    {
+      "requests": 1,
+      "capacity": 1,
+      "occurrences": 2,
+      "reachable_states": 101,
+      "enabled_transitions": 277,
+      "events": {
+        "ValidateExecuteFail": 41,
+        "Reserve": 9,
+        "ApplyExecuteReject": 60,
+        "ValidateExecuteOK": 7,
+        "Transfer": 18,
+        "Release": 46,
+        "Expire": 46,
+        "ApplyExecuteOK": 14,
+        "Acknowledge": 36
+      }
+    },
+    {
+      "requests": 1,
+      "capacity": 1,
+      "occurrences": 4,
+      "reachable_states": 1693,
+      "enabled_transitions": 7271,
+      "events": {
+        "ValidateExecuteFail": 1492,
+        "Reserve": 81,
+        "ApplyExecuteReject": 2404,
+        "ValidateExecuteOK": 200,
+        "Transfer": 270,
+        "Release": 806,
+        "Expire": 806,
+        "ApplyExecuteOK": 400,
+        "Acknowledge": 812
+      }
+    },
+    {
+      "requests": 2,
+      "capacity": 1,
+      "occurrences": 4,
+      "reachable_states": 8085,
+      "enabled_transitions": 38290,
+      "events": {
+        "ValidateExecuteFail": 6994,
+        "Reserve": 990,
+        "ApplyExecuteReject": 10280,
+        "ValidateExecuteOK": 770,
+        "Transfer": 1980,
+        "Release": 5060,
+        "Expire": 5060,
+        "ApplyExecuteOK": 1540,
+        "Acknowledge": 5616
+      }
+    },
+    {
+      "requests": 2,
+      "capacity": 2,
+      "occurrences": 4,
+      "reachable_states": 10201,
+      "enabled_transitions": 55954,
+      "events": {
+        "ValidateExecuteFail": 8282,
+        "Reserve": 1818,
+        "ApplyExecuteReject": 12120,
+        "ValidateExecuteOK": 1414,
+        "Transfer": 3636,
+        "Release": 9292,
+        "Expire": 9292,
+        "ApplyExecuteOK": 2828,
+        "Acknowledge": 7272
+      }
+    }
+  ],
+  "sqlite_handover_trace": [
+    {
+      "event": "Reserve",
+      "epoch": 0,
+      "accepted": true,
+      "effects": [],
+      "pending": [],
+      "finished": [],
+      "cached_valid": []
+    },
+    {
+      "event": "ValidateExecuteOK",
+      "epoch": 0,
+      "accepted": null,
+      "effects": [],
+      "pending": [
+        0
+      ],
+      "finished": [],
+      "cached_valid": [
+        0
+      ]
+    },
+    {
+      "event": "Transfer",
+      "epoch": 0,
+      "accepted": true,
+      "effects": [],
+      "pending": [
+        0
+      ],
+      "finished": [],
+      "cached_valid": [
+        0
+      ]
+    },
+    {
+      "event": "ApplyExecuteReject",
+      "epoch": 0,
+      "accepted": false,
+      "effects": [],
+      "pending": [],
+      "finished": [
+        0
+      ],
+      "cached_valid": []
+    },
+    {
+      "event": "ValidateExecuteOK",
+      "epoch": 1,
+      "accepted": null,
+      "effects": [],
+      "pending": [
+        1
+      ],
+      "finished": [
+        0
+      ],
+      "cached_valid": [
+        1
+      ]
+    },
+    {
+      "event": "ApplyExecuteOK",
+      "epoch": 1,
+      "accepted": true,
+      "effects": [
+        [
+          "effect",
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "pending": [],
+      "finished": [
+        0,
+        1
+      ],
+      "cached_valid": []
+    }
+  ]
+}

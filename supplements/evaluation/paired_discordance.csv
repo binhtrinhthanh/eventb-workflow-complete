@@ -1,0 +1,16 @@
+budget,mode,model_only,random_only
+1,conformance,115,91
+1,audit,118,91
+1,combined,115,91
+2,conformance,89,81
+2,audit,98,84
+2,combined,89,81
+4,conformance,42,38
+4,audit,47,42
+4,combined,42,38
+8,conformance,11,15
+8,audit,17,17
+8,combined,11,15
+16,conformance,0,0
+16,audit,4,0
+16,combined,0,0

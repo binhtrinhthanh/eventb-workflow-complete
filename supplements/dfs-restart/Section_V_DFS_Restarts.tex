@@ -1,0 +1,55 @@
+% Insert after the existing Sleep-set DFS paragraph in Section V-H.
+\paragraph{Sensitivity to early DFS choices.}
+\hl{We compared the original sleep-set DFS traversal with a
+first-leaf restart variant on the same three configurations,
+50 seeds, and 550 qualified seed--mutant--configuration trials
+per method. Both variants used the same protocol constraints
+and checking procedure. For each seed, the restart variant
+used the same first traversal as the original baseline. Each
+subsequent restart began at the root with an empty sleep set
+and a new seeded ordering of the hooks, retaining its first
+complete schedule. We discarded exact duplicate schedules and
+allowed up to 128 attempts to obtain 16 distinct schedules.
+Every suite reached 16 on its first 16 attempts. This
+comparison varies how schedules are sampled across traversals.}
+
+\begin{table}[!t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{1pt}
+\caption{Cumulative detections on the 550 qualified trials per
+method. Each cell reports conformance, audit, and combined
+detections (C/A/B).}
+\label{tab:wf_dfs_restarts}
+\begin{tabular}{@{}rrrrr@{}}
+\hline
+Budget & DFS & DFS restart & Model-derived & Random \\
+\hline
+1  & 274/269/274 & 274/269/274 & 314/307/314 & 290/280/290 \\
+2  & 274/269/274 & 376/369/376 & 415/408/415 & 407/394/407 \\
+4  & 274/269/274 & 463/456/463 & 492/485/492 & 488/480/488 \\
+8  & 274/269/274 & 507/503/507 & 532/530/532 & 536/530/536 \\
+16 & 274/269/274 & 539/538/539 & 550/550/550 & 550/546/550 \\
+\hline
+\end{tabular}
+\end{table}
+
+\hl{The median common prefix decreased from 27, 59, and 123
+hooks to zero in the three configurations. The median number
+of distinct orders of application hooks increased from six to
+sixteen in each configuration. Table}~\ref{tab:wf_dfs_restarts}
+\hl{shows that the first-replay results are identical for the two
+DFS variants. By budget 16, restart-based DFS detects 538 of 550
+trials in audit-only mode, compared with 269 for the original
+DFS. The restart variant detects all 200 qualified trials in
+each of the two larger configurations under every checking mode.
+Its remaining misses are confined to the smallest configuration.
+The model-derived and random methods retain higher pooled
+detection counts at budget 16.}
+
+\hl{In a separate serial timing run, both DFS variants received
+a prebuilt precedence graph. At} $(8,3)$, \hl{the median time
+to generate a 16-schedule suite increased from 1.18 to 16.72~ms
+with restarts, over three repetitions per seed. The comparison
+shows that the original DFS detection plateau is sensitive to
+how early scheduling decisions are diversified.}

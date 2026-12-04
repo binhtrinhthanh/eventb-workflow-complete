@@ -1,0 +1,11 @@
+{
+  "study": "CPython issue 23812, queue item loss after getter cancellation",
+  "issue": "https://bugs.python.org/issue23812",
+  "workflow_commit": "52a229fb53e661bcc6720c71f6f14baa847133d5",
+  "buggy_archive_sha256": "580ea6b8a388d016a2eca2cd1bd115dafed34e0f2d0be58769ad6f7ba98f54e5",
+  "fixed_archive_sha256": "4d41a5e9329426e35473d1a97b12ab9fab74793bbc1e1b201137b0ccc143bf99",
+  "build": "GCC 14.2 on x86-64 Linux; compatibility warnings and private sinpi rename in both revisions",
+  "reproduced_twice": true,
+  "directed_replays_total": 6,
+  "scheduled_replays_total": 3200
+}

@@ -1,0 +1,300 @@
+{
+  "mutant": "reserve_cached",
+  "n": 2,
+  "k": 4,
+  "depth": 2,
+  "legal_schedules": 6,
+  "failing_schedules": 4,
+  "pct_outcomes": 8,
+  "pct_detecting_outcomes": 2,
+  "choices": [
+    {
+      "ranking": [
+        [
+          0,
+          "reserve"
+        ],
+        [
+          1,
+          "reserve"
+        ]
+      ],
+      "change_step": 1,
+      "order": [
+        [
+          1,
+          "reserve",
+          "probe"
+        ],
+        [
+          0,
+          "reserve",
+          "probe"
+        ],
+        [
+          0,
+          "reserve",
+          "apply"
+        ],
+        [
+          1,
+          "reserve",
+          "apply"
+        ]
+      ],
+      "detects": true
+    },
+    {
+      "ranking": [
+        [
+          0,
+          "reserve"
+        ],
+        [
+          1,
+          "reserve"
+        ]
+      ],
+      "change_step": 2,
+      "order": [
+        [
+          1,
+          "reserve",
+          "probe"
+        ],
+        [
+          1,
+          "reserve",
+          "apply"
+        ],
+        [
+          0,
+          "reserve",
+          "probe"
+        ],
+        [
+          0,
+          "reserve",
+          "apply"
+        ]
+      ],
+      "detects": false
+    },
+    {
+      "ranking": [
+        [
+          0,
+          "reserve"
+        ],
+        [
+          1,
+          "reserve"
+        ]
+      ],
+      "change_step": 3,
+      "order": [
+        [
+          1,
+          "reserve",
+          "probe"
+        ],
+        [
+          1,
+          "reserve",
+          "apply"
+        ],
+        [
+          0,
+          "reserve",
+          "probe"
+        ],
+        [
+          0,
+          "reserve",
+          "apply"
+        ]
+      ],
+      "detects": false
+    },
+    {
+      "ranking": [
+        [
+          0,
+          "reserve"
+        ],
+        [
+          1,
+          "reserve"
+        ]
+      ],
+      "change_step": 4,
+      "order": [
+        [
+          1,
+          "reserve",
+          "probe"
+        ],
+        [
+          1,
+          "reserve",
+          "apply"
+        ],
+        [
+          0,
+          "reserve",
+          "probe"
+        ],
+        [
+          0,
+          "reserve",
+          "apply"
+        ]
+      ],
+      "detects": false
+    },
+    {
+      "ranking": [
+        [
+          1,
+          "reserve"
+        ],
+        [
+          0,
+          "reserve"
+        ]
+      ],
+      "change_step": 1,
+      "order": [
+        [
+          0,
+          "reserve",
+          "probe"
+        ],
+        [
+          1,
+          "reserve",
+          "probe"
+        ],
+        [
+          1,
+          "reserve",
+          "apply"
+        ],
+        [
+          0,
+          "reserve",
+          "apply"
+        ]
+      ],
+      "detects": true
+    },
+    {
+      "ranking": [
+        [
+          1,
+          "reserve"
+        ],
+        [
+          0,
+          "reserve"
+        ]
+      ],
+      "change_step": 2,
+      "order": [
+        [
+          0,
+          "reserve",
+          "probe"
+        ],
+        [
+          0,
+          "reserve",
+          "apply"
+        ],
+        [
+          1,
+          "reserve",
+          "probe"
+        ],
+        [
+          1,
+          "reserve",
+          "apply"
+        ]
+      ],
+      "detects": false
+    },
+    {
+      "ranking": [
+        [
+          1,
+          "reserve"
+        ],
+        [
+          0,
+          "reserve"
+        ]
+      ],
+      "change_step": 3,
+      "order": [
+        [
+          0,
+          "reserve",
+          "probe"
+        ],
+        [
+          0,
+          "reserve",
+          "apply"
+        ],
+        [
+          1,
+          "reserve",
+          "probe"
+        ],
+        [
+          1,
+          "reserve",
+          "apply"
+        ]
+      ],
+      "detects": false
+    },
+    {
+      "ranking": [
+        [
+          1,
+          "reserve"
+        ],
+        [
+          0,
+          "reserve"
+        ]
+      ],
+      "change_step": 4,
+      "order": [
+        [
+          0,
+          "reserve",
+          "probe"
+        ],
+        [
+          0,
+          "reserve",
+          "apply"
+        ],
+        [
+          1,
+          "reserve",
+          "probe"
+        ],
+        [
+          1,
+          "reserve",
+          "apply"
+        ]
+      ],
+      "detects": false
+    }
+  ]
+}

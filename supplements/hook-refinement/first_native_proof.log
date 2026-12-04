@@ -1,0 +1,65 @@
+Workspace: /tmp/rodin-headless.TV2aZo
+Processing 1 archives
+
+=== Step 1: Extracting archives ===
+  SharedWorkflowHooks_Rodin_Source → SharedWorkflowHooks
+
+=== Step 2: Building headless builder plugin ===
+----------
+1. WARNING in /tmp/rodin-headless.B1RQPO/rodinbuilder/HeadlessBuilder.java (at line 17)
+	import org.eventb.core.ast.Formula;
+	       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The import org.eventb.core.ast.Formula is never used
+----------
+2. WARNING in /tmp/rodin-headless.B1RQPO/rodinbuilder/HeadlessBuilder.java (at line 18)
+	import org.eventb.core.ast.FormulaFactory;
+	       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The import org.eventb.core.ast.FormulaFactory is never used
+----------
+3. WARNING in /tmp/rodin-headless.B1RQPO/rodinbuilder/HeadlessBuilder.java (at line 19)
+	import org.eventb.core.ast.Predicate;
+	       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The import org.eventb.core.ast.Predicate is never used
+----------
+3 problems (3 warnings)
+  Plugin built: /tmp/rodin-headless.B1RQPO/rodinbuilder_rodinheadlessB1RQPO.jar
+
+=== Step 3: Running Rodin headless builder ===
+Rodin build timeout: 160s
+Importing: SharedWorkflowHooks
+Auto-tactic profile: Workflow Atelier
+Building workspace...
+Build complete.
+=== Static check results ===
+  Resource: OK
+  ResourceHooks: OK
+  HookCalls: OK
+  Pool: OK
+Static check: ALL COMPONENTS ACCURATE
+=== Auto-prove: Resource ===
+  Total POs: 24, undischarged: 0
+  Discharged: 24/24
+=== Auto-prove: ResourceHooks ===
+  Total POs: 22, undischarged: 0
+  Discharged: 22/22
+=== Auto-prove: HookCalls ===
+  Total POs: 0, undischarged: 0
+  Discharged: 0/0
+=== Auto-prove: Pool ===
+  Total POs: 0, undischarged: 0
+  Discharged: 0/0
+Auto-prover: ALL PROOF OBLIGATIONS DISCHARGED
+!SESSION 2026-12-02 06:29:30.423 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=21.0.13.1
+java.vendor=Debian
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en
+Framework arguments:  -application rodinbuilder.rodinheadlessB1RQPO.headlessBuilder
+Command-line arguments:  -application rodinbuilder.rodinheadlessB1RQPO.headlessBuilder -data /tmp/rodin-headless.TV2aZo -consolelog
+!ENTRY org.eclipse.core.resources 2 10035 2026-12-02 06:29:43.175
+!MESSAGE The workspace will exit with unsaved changes in this session.
+
+=== Step 4: Repackaging archives ===
+  SharedWorkflowHooks_Rodin_Source: 16 file(s) updated
+
+Done.

@@ -1,0 +1,62 @@
+% Replace the request-priority paragraph AND its table in Section V-E.
+\paragraph{PCT and request-priority scheduling.}
+\hl{We implemented the depth-two PCT scheduling algorithm}
+~\cite{burckhardt2010pct}\hl{ at the declared hook boundaries.
+Each operation occurrence is a logical thread with two atomic
+steps, validation followed by application. A thread is runnable
+when the predecessors of its next step have completed. PCT draws
+a uniform permutation of distinct initial thread priorities and
+one uniform change point over the dynamic hook steps. It runs
+the highest-priority runnable thread at each step. Upon reaching
+the change point, it lowers the executing thread's priority below
+all initial priorities. For} $n$ \hl{requests, the fixture has}
+$N=8n$ \hl{logical threads and} $K=16n$ \hl{hook steps.
+We retain the request-priority variant as a separate empirical
+baseline. It assigns priorities to requests and resolves ties
+between their enabled hooks uniformly.}
+
+\hl{We checked the depth-two mechanism in an isolated two-thread
+test of the cached-reservation mutant with unit capacity.
+Ordering each validation before the other thread's application
+is sufficient to expose the stale check. Exhaustive enumeration
+of the six legal schedules shows that no single cross-thread
+ordering constraint suffices. Four schedules expose the fault.
+Among the eight equiprobable PCT choices, two expose it. The
+exact detection probability of} $1/4$ \hl{exceeds the depth-two
+lower bound of} $1/(NK)=1/8$ \hl{for this control. This depth
+argument applies to the isolated control. The fault depths in
+the full workflow are left unclassified.}
+
+\hl{For the full workflow, we ran PCT on the same three
+configurations, 50 seeds, 550 qualified trials, and replay
+budgets as the other methods. All 2,400 reference replays
+passed. Across 8,800 mutant replays, Table}~\ref{tab:wf_priority_baseline}
+\hl{reports the cumulative detections. We additionally replayed
+all 16 schedules at seed zero for each configuration, on the
+reference and all applicable evaluation mutants, using one
+controlled Python thread per operation. The first-failure
+indices in all 224 threaded replays agree with the paired
+hook replay. At budget 16, PCT detects 316 trials with audits
+and 323 with conformance checking. The comparison concerns
+the tested hook boundaries and budgets.}
+
+\begin{table}[!t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Cumulative detections on 550 qualified trials per
+priority-based baseline. Cells give conformance, audit, and
+combined counts (C/A/B).}
+\label{tab:wf_priority_baseline}
+\begin{tabular}{@{}rrr@{}}
+\hline
+Budget & PCT ($d=2$) & Request-priority \\
+\hline
+1  & 149/147/149 & 176/176/176 \\
+2  & 202/199/202 & 261/261/261 \\
+4  & 252/248/252 & 329/329/329 \\
+8  & 287/282/287 & 377/377/377 \\
+16 & 323/316/323 & 399/399/399 \\
+\hline
+\end{tabular}
+\end{table}
